@@ -5,3 +5,5 @@ More text in README.
 
 Don't forget screencast mode!
 
+Added a few lines of text at the end of the README.
+
