@@ -7,3 +7,4 @@ Don't forget screencast mode!
 
 Added a few lines of text at the end of the README.
 
+Added a few lines in main branch.
